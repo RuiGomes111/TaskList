@@ -1,4 +1,16 @@
-export default function TaskInput({ textInput, handleText, handleSubmit }) {
+import React from "react";
+
+type TaskInputProps = {
+  textInput: string;
+  handleText: (event: React.ChangeEvent<HTMLInputElement>) => void;
+  handleSubmit: (event: React.FormEvent<HTMLFormElement>) => void;
+};
+
+export default function TaskInput({
+  textInput,
+  handleText,
+  handleSubmit,
+}: TaskInputProps) {
   return (
     <form
       onSubmit={handleSubmit}
